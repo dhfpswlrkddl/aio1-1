@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="순수 HTML, CSS, JavaScript로 제작한 반응형 웹 개발자 포트폴리오" />
+  <title>Portfolio | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo" aria-label="홈으로 이동">
+        <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="logo-text">Portfolio</span>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="다크 모드 전환"
+          aria-pressed="false"
+        >
+          <i class="fa-solid fa-moon" id="theme-icon" aria-hidden="true"></i>
+        </button>
+
+        <button
+          type="button"
+          id="hamburger-btn"
+          class="icon-btn hamburger-btn"
+          aria-label="메뉴 열기"
+          aria-expanded="false"
+          aria-controls="nav-list"
+        >
+          <i class="fa-solid fa-bars" id="hamburger-icon" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero-section">
+      <div class="container hero-content reveal">
+        <p class="hero-badge">
+          <i class="fa-solid fa-code" aria-hidden="true"></i>
+          <span>Web Frontend Developer</span>
+        </p>
+        <h1 class="hero-title">
+          안녕하세요!<br />
+          기본기에 충실한 개발자 <span class="highlight">김동현</span>입니다.
+        </h1>
+        <p class="hero-subtitle">
+          HTML, CSS, JavaScript의 동작 원리를 깊이 이해하고,
+          사용자 경험과 접근성을 고려한 인터랙티브 웹을 만듭니다.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>프로젝트 보기</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>연락하기</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container reveal">
+        <header class="section-header">
+          <p class="section-eyebrow">About Me</p>
+          <h2 class="section-title">저를 소개합니다</h2>
+        </header>
+
+        <div class="about-grid">
+          <figure class="about-media">
+            <img
+              src="images/profile.svg"
+              alt="안경을 쓰고 미소 짓고 있는 프론트엔드 개발자 프로필 일러스트"
+              class="profile-img"
+              width="320"
+              height="320"
+            />
+          </figure>
+
+          <article class="about-body">
+            <h3 class="about-heading">
+              사용자 이벤트에서 화면 변화까지의 흐름을 설계합니다.
+            </h3>
+            <p class="about-text">
+              프레임워크를 사용하기에 앞서 브라우저가 HTML, CSS, JavaScript를 해석하고
+              DOM을 업데이트하는 기본 원리를 탄탄히 다지고 있습니다.
+            </p>
+            <p class="about-text">
+              시맨틱 마크업으로 의미 있는 구조를 세우고, 반응형 레이아웃과 비동기 API 연동,
+              예외 상태(로딩·에러·빈 화면) 처리까지 꼼꼼하게 구현하는 것을 중요하게 생각합니다.
+            </p>
+
+            <ul class="about-highlights">
+              <li class="highlight-item">
+                <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+                <span>시맨틱 HTML &amp; 웹 접근성 준수</span>
+              </li>
+              <li class="highlight-item">
+                <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+                <span>모바일 퍼스트 반응형 UI 설계</span>
+              </li>
+              <li class="highlight-item">
+                <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+                <span>상태 기반 DOM 렌더링 &amp; 비동기 API 처리</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="container reveal">
+        <header class="section-header">
+          <p class="section-eyebrow">Skills</p>
+          <h2 class="section-title">기술 스택</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-brands fa-html5" aria-hidden="true"></i>
+            </div>
+            <h3 class="skill-title">HTML5</h3>
+            <p class="skill-desc">
+              시맨틱 태그를 활용한 문서 구조화, 폼 접근성(label-input 연결), SEO 친화적 마크업
+            </p>
+            <ul class="skill-tags">
+              <li>Semantic Tags</li>
+              <li>Accessibility</li>
+              <li>Forms</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+            </div>
+            <h3 class="skill-title">CSS3</h3>
+            <p class="skill-desc">
+              CSS 변수 기반 다크 모드 테마, Flexbox 및 Grid 레이아웃, 모바일 퍼스트 반응형 디자인
+            </p>
+            <ul class="skill-tags">
+              <li>Flexbox &amp; Grid</li>
+              <li>CSS Variables</li>
+              <li>Responsive</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-brands fa-js" aria-hidden="true"></i>
+            </div>
+            <h3 class="skill-title">JavaScript (ES6+)</h3>
+            <p class="skill-desc">
+              DOM 조작과 이벤트 위임, Fetch &amp; async/await 비동기 처리, Intersection Observer 활용
+            </p>
+            <ul class="skill-tags">
+              <li>DOM &amp; Events</li>
+              <li>Async / Fetch</li>
+              <li>State Pattern</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">
+              <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
+            </div>
+            <h3 class="skill-title">Tools &amp; Deploy</h3>
+            <p class="skill-desc">
+              Git 버전 관리, GitHub 협업을 통한 코드 관리 및 GitHub Pages 정적 사이트 배포
+            </p>
+            <ul class="skill-tags">
+              <li>Git / GitHub</li>
+              <li>GitHub Pages</li>
+              <li>VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="container reveal">
+        <header class="section-header">
+          <p class="section-eyebrow">Projects</p>
+          <h2 class="section-title">GitHub 저장소</h2>
+          <p class="section-subtitle">
+            GitHub REST API를 통해 실시간으로 불러온 공개 저장소 목록입니다.
+          </p>
+        </header>
+
+        <div class="projects-toolbar">
+          <div class="filter-group" id="project-filters" role="group" aria-label="언어별 프로젝트 필터">
+            <button type="button" class="filter-btn active" data-filter="all">전체</button>
+          </div>
+          <button type="button" id="refresh-projects-btn" class="btn btn-outline btn-sm">
+            <i class="fa-solid fa-rotate-right" aria-hidden="true"></i>
+            <span>새로고침</span>
+          </button>
+        </div>
+
+        <div id="projects-container" class="projects-container" aria-live="polite">
+          <!-- JavaScript가 상태(로딩/성공/에러/빈 상태)에 따라 동적으로 렌더링합니다 -->
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container reveal">
+        <header class="section-header">
+          <p class="section-eyebrow">Contact</p>
+          <h2 class="section-title">문의하기</h2>
+          <p class="section-subtitle">
+            프로젝트 협업이나 궁금한 점이 있다면 메시지를 남겨주세요.
+          </p>
+        </header>
+
+        <div class="contact-wrapper">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name" class="form-label">
+                이름 <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                class="form-control"
+                placeholder="홍길동"
+                autocomplete="name"
+                aria-describedby="name-error"
+                required
+              />
+              <p id="name-error" class="form-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email" class="form-label">
+                이메일 <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                class="form-control"
+                placeholder="example@email.com"
+                autocomplete="email"
+                aria-describedby="email-error"
+                required
+              />
+              <p id="email-error" class="form-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message" class="form-label">
+                메시지 <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="contact-message"
+                name="message"
+                class="form-control form-textarea"
+                rows="5"
+                placeholder="문의 내용을 입력해 주세요."
+                aria-describedby="message-error"
+                required
+              ></textarea>
+              <p id="message-error" class="form-error" role="alert"></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-submit">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                <span>메시지 보내기</span>
+              </button>
+            </div>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 김동현. All rights reserved.</p>
+      <ul class="social-links">
+        <li>
+          <a
+            href="https://github.com/dhfpswlrkddl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-link"
+            aria-label="GitHub 프로필 새 창에서 열기"
+          >
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <span>GitHub</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="social-link">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <span>Contact</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <button
+    type="button"
+    id="scroll-top-btn"
+    class="scroll-top-btn"
+    aria-label="페이지 맨 위로 이동"
+  >
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+</body>
+</html>
